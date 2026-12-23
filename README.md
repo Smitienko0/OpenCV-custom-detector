@@ -4,7 +4,7 @@ Tkinter-приложение для распознавания объектов 
 отслеживания одной цели, записи датасетов и дообучения кастомного детектора.
 Пример работы до обучения
 
-<img width="562" height="418" alt="Screenshot_12" src="https://github.com/user-attachments/assets/2cbb2393-bb1a-4dca-8ad0-20d10141f0ae" style="width:40%; height:auto;"/>
+<img width="562" height="418" alt="Screenshot_12" src="https://github.com/user-attachments/assets/2cbb2393-bb1a-4dca-8ad0-20d10141f0ae" style="width:60%; height:auto;"/>
 
 далее в режиме записи создается датасет
 
@@ -14,7 +14,7 @@ Tkinter-приложение для распознавания объектов 
 
 До обучаем на трех объектах, результат
 
-<img width="962" height="611" alt="Screenshot_18" src="https://github.com/user-attachments/assets/9fdf8148-a9a7-4edd-969b-6991c6fb3625" style="width:40%; height:auto;"/>
+<img width="962" height="611" alt="Screenshot_18" src="https://github.com/user-attachments/assets/9fdf8148-a9a7-4edd-969b-6991c6fb3625" style="width:60%; height:auto;"/>
 
 Три объекта успешно распознаны, четвертый объект не участвовал в обучении и сохранил стандартное обозначение.
 
