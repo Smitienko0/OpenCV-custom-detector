@@ -3,13 +3,19 @@
 Tkinter-приложение для распознавания объектов через YOLO (COCO + кастомная модель),
 отслеживания одной цели, записи датасетов и дообучения кастомного детектора.
 Пример работы до обучения
-<img width="562" height="418" alt="Screenshot_12" src="https://github.com/user-attachments/assets/2cbb2393-bb1a-4dca-8ad0-20d10141f0ae" />
+
+<img width="562" height="418" alt="Screenshot_12" src="https://github.com/user-attachments/assets/2cbb2393-bb1a-4dca-8ad0-20d10141f0ae" style="width:40%; height:auto;"/>
+
 далее в режиме записи создается датасет
-<img width="696" height="554" alt="Screenshot_16" src="https://github.com/user-attachments/assets/b2891618-e691-4be5-aaea-735569295975" />
-<img width="694" height="476" alt="Screenshot_14" src="https://github.com/user-attachments/assets/78faf02f-a28d-43d5-85dc-e9b91c2b3e09" />
-<img width="701" height="506" alt="Screenshot_15" src="https://github.com/user-attachments/assets/d13a4e9f-c4d1-4707-9f14-1dc7f65234be" />
+
+<img width="696" height="554" alt="Screenshot_16" src="https://github.com/user-attachments/assets/b2891618-e691-4be5-aaea-735569295975" style="width:20%; height:auto;" />
+<img width="694" height="476" alt="Screenshot_14" src="https://github.com/user-attachments/assets/78faf02f-a28d-43d5-85dc-e9b91c2b3e09" style="width:20%; height:auto;" />
+<img width="701" height="506" alt="Screenshot_15" src="https://github.com/user-attachments/assets/d13a4e9f-c4d1-4707-9f14-1dc7f65234be" style="width:20%; height:auto;" />
+
 До обучаем на трех объектах, результат
-<img width="962" height="611" alt="Screenshot_18" src="https://github.com/user-attachments/assets/9fdf8148-a9a7-4edd-969b-6991c6fb3625" />
+
+<img width="962" height="611" alt="Screenshot_18" src="https://github.com/user-attachments/assets/9fdf8148-a9a7-4edd-969b-6991c6fb3625" style="width:40%; height:auto;"/>
+
 Три объекта успешно распознаны, четвертый объект не участвовал в обучении и сохранил стандартное обозначение.
 
 
