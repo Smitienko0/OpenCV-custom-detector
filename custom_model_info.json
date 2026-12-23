@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "Есентуки",
+    "Сок",
+    "COFFEE"
+  ],
+  "dataset_details": [
+    {
+      "folder": "C:\\Users\\S1ro\\Desktop\\V_ai\\recordings\\rec_20261223_080839",
+      "class_name": "Есентуки"
+    },
+    {
+      "folder": "C:\\Users\\S1ro\\Desktop\\V_ai\\recordings\\rec_20261223_081010",
+      "class_name": "Сок"
+    },
+    {
+      "folder": "C:\\Users\\S1ro\\Desktop\\V_ai\\recordings\\rec_20261223_081129",
+      "class_name": "COFFEE"
+    }
+  ],
+  "trained_at": "2026-12-23T08:16:21.122200"
+}
